@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberty Heritage Private School | Ongwediva, Namibia</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Demo Banner -->
+    <div class="demo-banner">
+        <i class="fas fa-tools"></i> Demo website created for Liberty Heritage Private School &mdash; ready to go live in 2 hours
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Liberty Heritage School Logo">
+                <span>Liberty Heritage</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#registration" class="nav-link">Register</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Liberty Heritage Private School</h1>
+                <p class="tagline">"Train up a child in the way he should go" - Proverbs 22:6</p>
+                <p class="subtitle">A Private Combined (Primary-Secondary) School in Ongwediva, Namibia</p>
+                <div class="hero-buttons">
+                    <a href="#registration" class="btn btn-primary">Register Now</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/583324515_845578461774645_1365320572877848969_n.jpg" alt="Award Ceremony">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Our School</h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Welcome to Liberty Heritage School</h3>
+                    <p>Liberty Heritage School in Ongwediva Town is a prestigious Private Combined (Primary-Secondary) school in Namibia. We are committed to providing quality education grounded in Christian values, nurturing each child's potential to become responsible citizens.</p>
+                    <p>Our dedicated staff ensures that every learner receives personalized attention, fostering academic excellence, moral integrity, and social responsibility.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Quality Education</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cross"></i>
+                            <span>Christian Values</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <span>Small Class Sizes</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-home"></i>
+                            <span>Hostel Available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/Incoming LRC 2026.jpg" alt="Our Students">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-user-graduate"></i>
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Teachers</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-trophy"></i>
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Awards</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-book"></i>
+                    <span class="stat-number">13</span>
+                    <span class="stat-label">Subjects</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">School Gallery</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" onclick="moveCarousel(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="carousel-slide">
+                            <img src="images/Incoming LRC 2026.jpg" alt="LRC 2026">
+                            <div class="slide-caption">LRC Leadership 2026</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/583324515_845578461774645_1365320572877848969_n.jpg" alt="Award Ceremony">
+                            <div class="slide-caption">Award Ceremony</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/493728362_680873774911782_8772385949600074454_n.jpg" alt="Achievements">
+                            <div class="slide-caption">Academic Excellence</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/557610795_805341092465049_3230253353444840217_n.jpg" alt="School Activities">
+                            <div class="slide-caption">Entrepreneurship Day</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/509932655_720037554328737_7592243954937769885_n.jpg" alt="Beach Trip">
+                            <div class="slide-caption">School Excursion</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/559993645_818253967840428_7280007936681382378_n.jpg" alt="Field Trip">
+                            <div class="slide-caption">Educational Trip</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/549700871_808011655531326_965553108637617340_n.jpg" alt="Students">
+                            <div class="slide-caption">Our Learners</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/488467594_656100784055748_4063475991020524365_n.jpg" alt="Sports">
+                            <div class="slide-caption">Sports Day</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/534986037_768131836185975_6543117964824136751_n.jpg" alt="Activities">
+                            <div class="slide-caption">School Activities</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="images/552305675_796571236675368_9149096374552915930_n.jpg" alt="Events">
+                            <div class="slide-caption">School Events</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" onclick="moveCarousel(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="section registration" id="registration">
+        <div class="container">
+            <h2 class="section-title">Online Registration</h2>
+            <p class="section-subtitle">Complete the form below to register your child at Liberty Heritage Private School</p>
+
+            <form class="registration-form" id="registrationForm">
+                <!-- Personal Details -->
+                <div class="form-section">
+                    <h3><i class="fas fa-user"></i> Personal Details</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="Enter learner's full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="idNumber">ID Number *</label>
+                            <input type="text" id="idNumber" name="idNumber" required placeholder="Enter ID number">
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Birth *</label>
+                            <div class="dob-fields">
+                                <select id="dobDay" name="dobDay" required>
+                                    <option value="">Day</option>
+                                </select>
+                                <select id="dobMonth" name="dobMonth" required>
+                                    <option value="">Month</option>
+                                    <option value="January">January</option>
+                                    <option value="February">February</option>
+                                    <option value="March">March</option>
+                                    <option value="April">April</option>
+                                    <option value="May">May</option>
+                                    <option value="June">June</option>
+                                    <option value="July">July</option>
+                                    <option value="August">August</option>
+                                    <option value="September">September</option>
+                                    <option value="October">October</option>
+                                    <option value="November">November</option>
+                                    <option value="December">December</option>
+                                </select>
+                                <select id="dobYear" name="dobYear" required>
+                                    <option value="">Year</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="e.g., 081 123 4567">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter email address">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Previous School -->
+                <div class="form-section">
+                    <h3><i class="fas fa-school"></i> Previous School</h3>
+                    <div class="form-group full-width">
+                        <label for="previousSchool">Previous School Name</label>
+                        <input type="text" id="previousSchool" name="previousSchool" placeholder="Enter previous school name (if applicable)">
+                    </div>
+                </div>
+
+                <!-- Session Preference -->
+                <div class="form-section">
+                    <h3><i class="fas fa-clock"></i> Session Preference</h3>
+                    <div class="session-options">
+                        <label class="radio-card">
+                            <input type="radio" name="session" value="Full-time (08:00-17:00)" required>
+                            <div class="radio-card-content">
+                                <i class="fas fa-sun"></i>
+                                <span class="radio-title">Full-time</span>
+                                <span class="radio-desc">08:00 - 17:00</span>
+                            </div>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="session" value="Part-time (17:00-20:00)">
+                            <div class="radio-card-content">
+                                <i class="fas fa-moon"></i>
+                                <span class="radio-title">Part-time</span>
+                                <span class="radio-desc">17:00 - 20:00</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Subject Selection -->
+                <div class="form-section">
+                    <h3><i class="fas fa-book-open"></i> Subject Selection</h3>
+                    <p class="form-hint">Select all subjects you wish to register for:</p>
+                    <div class="subjects-grid">
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="English">
+                            <span class="checkmark"></span>
+                            <span>English</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Mathematics">
+                            <span class="checkmark"></span>
+                            <span>Mathematics</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Physical Science">
+                            <span class="checkmark"></span>
+                            <span>Physical Science</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Biology">
+                            <span class="checkmark"></span>
+                            <span>Biology</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Geography">
+                            <span class="checkmark"></span>
+                            <span>Geography</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="History">
+                            <span class="checkmark"></span>
+                            <span>History</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Accounting">
+                            <span class="checkmark"></span>
+                            <span>Accounting</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Business Studies">
+                            <span class="checkmark"></span>
+                            <span>Business Studies</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Economics">
+                            <span class="checkmark"></span>
+                            <span>Economics</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Agriculture">
+                            <span class="checkmark"></span>
+                            <span>Agriculture</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Computer Studies">
+                            <span class="checkmark"></span>
+                            <span>Computer Studies</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Oshindonga">
+                            <span class="checkmark"></span>
+                            <span>Oshindonga</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="subjects" value="Afrikaans">
+                            <span class="checkmark"></span>
+                            <span>Afrikaans</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Hostel Accommodation -->
+                <div class="form-section">
+                    <h3><i class="fas fa-bed"></i> Hostel Accommodation</h3>
+                    <label class="checkbox-item hostel-checkbox">
+                        <input type="checkbox" name="hostel" value="Yes">
+                        <span class="checkmark"></span>
+                        <span>I require hostel accommodation</span>
+                    </label>
+                </div>
+
+                <!-- Additional Information -->
+                <div class="form-section">
+                    <h3><i class="fas fa-info-circle"></i> Additional Information</h3>
+                    <div class="form-group full-width">
+                        <label for="additionalInfo">Any additional information or special requirements</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Enter any additional information here..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Submission Options -->
+                <div class="form-section submit-section">
+                    <h3><i class="fas fa-paper-plane"></i> Submit Your Registration</h3>
+                    <p class="form-hint">Choose how you would like to submit your registration:</p>
+                    <div class="submit-buttons">
+                        <button type="button" class="btn btn-whatsapp" onclick="submitToWhatsApp()">
+                            <i class="fab fa-whatsapp"></i> Submit via WhatsApp
+                        </button>
+                        <button type="button" class="btn btn-email" onclick="submitToEmail()">
+                            <i class="fas fa-envelope"></i> Submit via Email
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Address</h4>
+                        <p>6QM9+5HF, Ongwediva<br>Namibia</p>
+                        <a href="https://maps.google.com/?q=6QM9+5HF,Ongwediva" target="_blank" class="btn btn-small">Get Directions</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p>065 231 330</p>
+                        <a href="tel:065231330" class="btn btn-small">Call Now</a>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Office Hours</h4>
+                        <p>Monday - Friday<br>7:00 AM - 3:00 PM</p>
+                        <p class="closed">Saturday & Sunday: Closed</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <h4>WhatsApp</h4>
+                        <p>Quick inquiries welcome</p>
+                        <a href="https://wa.me/26465231330" target="_blank" class="btn btn-small btn-whatsapp-small">Message Us</a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3734.5!2d15.7!3d-17.78!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDQ2JzQ4LjAiUyAxNcKwNDInMDAuMCJF!5e0!3m2!1sen!2sna!4v1234567890"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Liberty Heritage School">
+                    <h3>Liberty Heritage Private School</h3>
+                    <p>"Train up a child in the way he should go, and when he is old he will not depart from it."</p>
+                    <p class="verse">- Proverbs 22:6</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#registration">Register</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 6QM9+5HF, Ongwediva, Namibia</p>
+                    <p><i class="fas fa-phone"></i> 065 231 330</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 7AM - 3PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Liberty Heritage Private School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/26465231330" target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
